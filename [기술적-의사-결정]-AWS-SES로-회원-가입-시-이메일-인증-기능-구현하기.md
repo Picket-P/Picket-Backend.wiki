@@ -143,6 +143,9 @@ sequenceDiagram
 ## 마일스톤 (Milestones)
 
 ~ 4/23: 테크 스펙 작성 및 피드백
-~ 4/24: 피드백 수정 후 EmailAuthService, SignUpController 구현.
+
+~ 4/24: 피드백 수정 후 EmailAuthService, SignUpController 구현
+
 ~ 4/25: 테스트 코드 작성 및 PR
+
 ~ 4/26: PR 리뷰 수정
