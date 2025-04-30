@@ -13,4 +13,4 @@
     - **docker-compose configs** 기능을 사용하여 **content**에 **yml** 파일 내용을 **String** 형태로 작성하고, 해당 **config**의 내용만 **docker container** 내부의 환경 설정 파일과 매핑되도록 구현하였습니다.
     - 때문에, 파일의 경로 변경될 걱정 없이 추후에 환경 설정을 변경하고 싶으면 **content** 내용만 변경해주면 되는 편리함을 보장하였습니다.
 
-### docker-compose configs 기능을 사용하기로 결정
+### docker-compose configs 기능을 사용하기로 결정했습니다.
