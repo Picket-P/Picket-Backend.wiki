@@ -88,4 +88,4 @@ Spring Security는 OAuth 과정을 자동화해주지만, 내부 로직이 복�
 ### **이외 고려 사항들 (Other Considerations)**
 
 - redirect URI는 OAuth 제공자(Google)에 사전 등록이 필요함
-- 탈퇴한 계정으로 로그인 시, 새로 insert 처리되며 과거 이력은 남기지 않음!
+- 탈퇴한 계정으로 로그인 시, 새로 insert 처리되며 과거 이력은 남기지 않음
