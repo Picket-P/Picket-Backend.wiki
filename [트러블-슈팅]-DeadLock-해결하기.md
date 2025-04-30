@@ -87,3 +87,4 @@ public class TicketCommandService {
 결과적으로 다음과 같이 데드락 발생을 해결하고 2개의 스레드로 코드를 실행 시 2개의 스레드 모두 티켓을 생성할 수 있었습니다.
 ![image (17)](https://github.com/user-attachments/assets/d7ee9369-ea03-465a-9454-56148a815f92)
 ![image (18)](https://github.com/user-attachments/assets/699bec33-166a-4f1e-9f72-fd29425d52e3)
+
