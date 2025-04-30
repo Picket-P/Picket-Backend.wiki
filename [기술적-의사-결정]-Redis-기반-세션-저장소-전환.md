@@ -99,7 +99,7 @@ session.getAttribute("user");
 1. 세션 객체 직렬화
 - 세션에 저장되는 사용자 객체(`AuthUser`)는 Redis에 직렬화되어 저장되므로 `Serializable`을 구현하도록 처리
 - JDK 직렬화 대신 **GenericJackson2JsonRedisSerializer**를 사용하여 **JSON 기반 직렬화**를 적용
-- Redis 데이터의 가독성을 높이고, 역직렬화 오류와 클래스 경로 노출 문제를 방지
+- Redis 데이터의 가독성을 높이고, 역직렬화 오류와 클래스 경로 노출 문제 방지
 
 1. **로그아웃 처리**
     - 로그아웃 시 session.invalidate()를 호출하면 Redis에 저장된 세션도 함께 제거
