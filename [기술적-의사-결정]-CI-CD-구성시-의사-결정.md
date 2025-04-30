@@ -94,27 +94,34 @@ Workflow는 다음 단계로 구성 됩니다.
 
 ```yaml
 spring:
-	application:
-		name: Picket
-    
-    datasource:
-	    driver-class-name: com.mysql.cj.jdbc.Driver
-	    url: ${AWS_RDS_URL}
-	    username: ${AWS_RDS_USERNAME}
-	    password: ${AWS_RDS_PASSWORD}
-    
-    jpa:
-	    hibernate:
-		    ddl-auto: validate
-		    show-sql: false
-	    properties:
-		    hibernate:
-			    dialect: org.hibernate.dialect.MySQLDialect
-			    format_sql: true
-    data:
-	    redis:
-		    host: ${AWS_REDIS_URL}
-		    port: ${AWS_REDIS_PORT}
+  application:
+    name: Picket
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${AWS_RDS_URL}
+    username: ${AWS_RDS_USERNAME}
+    password: ${AWS_RDS_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    open-in-view: false
+
+  data:
+    redis:
+      host: ${AWS_REDIS_URL}
+      port: ${AWS_REDIS_PORT}
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
 
 ```
 
