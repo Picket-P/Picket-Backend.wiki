@@ -28,7 +28,7 @@ refresh token 저장 및 암호화는 고려하지 않음
 
 카카오, naver등의 OAuth 다중 지원은 추후 계획으로 현재는 고려하지 않음
 
-![image.png](attachment:91ca6151-5d1b-4159-8aed-37d4bc3c632f:image.png)
+![스크린샷 2025-04-11 오후 7 44 23 (1)](https://github.com/user-attachments/assets/bc83a49a-f5d5-4167-b8e7-899c46666a58)
 
 플로우 요약
 
